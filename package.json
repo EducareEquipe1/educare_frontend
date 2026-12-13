@@ -19,7 +19,7 @@
     "@mediapipe/face_detection": "^0.4.1646425229",
     "@mui/material": "^6.4.7",
     "@mui/x-date-pickers": "^7.27.3",
-    "@tailwindcss/vite": "^4.1.7",
+    "@tailwindcss/vite": "^4.3.5",
     "@tensorflow-models/face-detection": "^1.0.3",
     "@tensorflow/tfjs": "^4.22.0",
     "@tensorflow/tfjs-converter": "^4.22.0",
